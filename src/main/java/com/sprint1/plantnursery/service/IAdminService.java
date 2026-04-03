@@ -12,7 +12,7 @@ Author : Nikhil Bandgad
 
 public interface IAdminService {
 	public Admin addAdmin(Admin admin);
-	public Admin removeAdmin(Admin admin);
-	public Admin validateAdmin(String adminId)throws UserNotFoundException;
-	public List<Admin> getAllUsers();
+	public void removeAdmin(int adminId) throws UserNotFoundException;
+	public Admin validateAdmin(int adminId) throws UserNotFoundException;
+	public List<Admin> getAllUsers() throws UserNotFoundException;
 }

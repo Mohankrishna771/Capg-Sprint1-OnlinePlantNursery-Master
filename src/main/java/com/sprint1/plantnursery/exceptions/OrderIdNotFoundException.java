@@ -23,7 +23,7 @@ public class OrderIdNotFoundException extends RuntimeException {
 	}
 
 	public OrderIdNotFoundException() {
-		
+		//Default constructor
 	}
 
 	public OrderIdNotFoundException(Throwable cause) {

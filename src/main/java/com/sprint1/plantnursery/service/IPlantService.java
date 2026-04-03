@@ -14,14 +14,14 @@ public interface IPlantService {
 	
 	Plant updatePlant(Plant plant, int id);
 	
-	Plant deletePlant(int plantId);
+	void deletePlant(int plantId);
 	
 	Plant getPlant(int plantId);
 	
-	Plant getPlant(String commonName);
+	
 	
 	List<Plant> getAllPlants();
 	
-	List<Plant> getAllPlants(String typeOfPlant);
+	
 
 }

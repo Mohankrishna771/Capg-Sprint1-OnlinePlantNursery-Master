@@ -18,5 +18,5 @@ public interface ICustomerService {
 	Customer getCustomer(int customerId) throws UserNotFoundException;
 	Customer updateCustomer(Customer customer,int customerId) throws UserNotFoundException;
 	List<Customer> getAllCustomers() throws UserNotFoundException;
-	Customer validateCustomer(Customer customer,String username, String password);
+	Customer validateCustomer(int customerId,String username, String password)throws UserNotFoundException;
 }

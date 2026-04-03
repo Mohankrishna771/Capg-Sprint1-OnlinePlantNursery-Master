@@ -24,8 +24,8 @@ public class OrderTable {
 	private int quantity;
 	private double price;
 	
-	@ManyToOne(fetch=FetchType.LAZY)
-	private Planter planter;
+//	@ManyToOne(fetch=FetchType.LAZY)
+//	private Planter planter;
 	
 	public OrderTable() {
 

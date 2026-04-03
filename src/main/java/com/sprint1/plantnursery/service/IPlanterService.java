@@ -9,7 +9,7 @@ Created By: Pruthvi Tilwankar
 
 public interface IPlanterService {
 	public Planter addPlanter(Planter planter);
-	public Planter updatePlanter(Planter planter);
+	public Planter updatePlanter(Planter planter, int id);
 	public Planter deletePlanter(int planterId);
 	public Planter getPlanter(int planterId);
 	public List<Planter> viewAllPlanters();

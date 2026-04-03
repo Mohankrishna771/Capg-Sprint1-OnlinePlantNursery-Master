@@ -13,5 +13,4 @@ Author : Saurabh Pawar
 public interface ICustomerRepository extends JpaRepository<Customer, Integer> {
 
 	Optional<Customer> findById(Integer customerId);
-
 }

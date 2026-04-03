@@ -1,5 +1,7 @@
 package com.sprint1.plantnursery.entity;
 
+import java.io.Serializable;
+
 import javax.persistence.Entity;
 import javax.persistence.FetchType;
 import javax.persistence.GeneratedValue;
@@ -13,7 +15,7 @@ Created By : Smita Pradhan
 
 @Entity
 @Table(name="seed")
-public class Seed 
+public class Seed implements Serializable
 {
 	@Id
 	@GeneratedValue
@@ -29,8 +31,7 @@ public class Seed
 	private double seedsCost;
 	private int seedsPerPacket;
 	
-	@ManyToOne(fetch=FetchType.LAZY)
-	private Planter planter;
+	
 
 	public int getSeedId() {
 		return id;

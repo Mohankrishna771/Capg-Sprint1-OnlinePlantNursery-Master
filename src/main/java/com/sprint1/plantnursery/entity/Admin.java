@@ -33,7 +33,6 @@ public class Admin {
 	public void setAdminUsername(String adminUsername) {
 		this.adminUsername = adminUsername;
 	}
-
 	public String getAdminPassword() {
 		return adminPassword;
 	}
